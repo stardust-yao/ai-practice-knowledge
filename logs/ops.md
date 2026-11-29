@@ -2013,3 +2013,16 @@
 - [传RSA已被OpenAI与Anthropic攻破，互联网加密要变天了？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076468&amp;idx=2&amp;sn=133ad9665035bc5be0491b4357010b3a) `2026-11-26`
 - [整理了最新Grok Bot的全网爆火用法！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730684&amp;idx=1&amp;sn=592128a596b371c818f6a81686262be0) `2026-11-27`
 - [前 DeepSeek 核心成员，带着新作来杭州了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730618&amp;idx=1&amp;sn=d46f765925094cda500421f327c6924e) `2026-11-27`
+
+## 2026-11-29 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 4 篇
+- **Feed 总量**: 31 篇
+- **累计已抓**: 897 篇
+
+**本次新增：**
+- [AI自主优化昇腾Kernel：探索自己的RSI路径，引起Anthropic联合创始人Jack Clark关注](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076822&amp;idx=3&amp;sn=cf2cdb6dd460200c737fd87e239c5f6c) `2026-11-28`
+- [「兄弟，法庭见！」OpenAI反诉苹果窃密](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076822&amp;idx=2&amp;sn=c88ee3f694b4e830cdc2e12fd66da9e6) `2026-11-28`
+- [具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076822&amp;idx=1&amp;sn=5fd55da9ad7ea848921603193d83e63f) `2026-11-28`
+- [刚刚：黎曼猜想证明正式通过独立验证！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730698&amp;idx=1&amp;sn=88d22e18b8bf3f02f7265e47ef51d4cf) `2026-11-29`
