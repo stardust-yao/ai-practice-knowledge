@@ -2026,3 +2026,21 @@
 - [「兄弟，法庭见！」OpenAI反诉苹果窃密](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076822&amp;idx=2&amp;sn=c88ee3f694b4e830cdc2e12fd66da9e6) `2026-11-28`
 - [具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076822&amp;idx=1&amp;sn=5fd55da9ad7ea848921603193d83e63f) `2026-11-28`
 - [刚刚：黎曼猜想证明正式通过独立验证！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730698&amp;idx=1&amp;sn=88d22e18b8bf3f02f7265e47ef51d4cf) `2026-11-29`
+
+## 2026-11-30 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 9 篇
+- **Feed 总量**: 35 篇
+- **累计已抓**: 906 篇
+
+**本次新增：**
+- [基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562836&amp;idx=1&amp;sn=9c289f2b9b474076494fedd10272beb4) `2026-11-30`
+- [线性注意力大「瘦身」！循环状态无损压到6-bit](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077091&amp;idx=2&amp;sn=c7e238b5f0cab22298d3d2f4f9196b44) `2026-11-30`
+- [不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077091&amp;idx=1&amp;sn=e0ac6ecfb1a4fae9cd0c88b8ab21065c) `2026-11-30`
+- [新国立开源ForceHarness，让大模型用上机械臂的力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076952&amp;idx=3&amp;sn=1e119fcc11a8b03b3a04e9b02d6d5d8f) `2026-11-29`
+- [AI奇点已经到来？马斯克：Yes](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076952&amp;idx=2&amp;sn=d83892c62f6bfa2c24c17d2483b79cd3) `2026-11-29`
+- [纯国产算力训出的285B智能体，真能干活吗？实测来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651076952&amp;idx=1&amp;sn=eec293a524b2dff3442b90ce19b821a4) `2026-11-29`
+- [刚刚！首个成体系的具身智能中文教程开源了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730904&amp;idx=1&amp;sn=168c5ba556585466e54bd2b1b1b97403) `2026-11-29`
+- [FDE生态专场：企业真实业务课题AI实战](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730899&amp;idx=1&amp;sn=ffd45328939a6e0b6966ebde31ebf948) `2026-11-29`
+- [AI Builder来碰头南京站来了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730869&amp;idx=1&amp;sn=edb02e297442b7eddd6e83d841d97f20) `2026-11-29`
