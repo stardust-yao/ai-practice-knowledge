@@ -2044,3 +2044,22 @@
 - [刚刚！首个成体系的具身智能中文教程开源了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730904&amp;idx=1&amp;sn=168c5ba556585466e54bd2b1b1b97403) `2026-11-29`
 - [FDE生态专场：企业真实业务课题AI实战](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730899&amp;idx=1&amp;sn=ffd45328939a6e0b6966ebde31ebf948) `2026-11-29`
 - [AI Builder来碰头南京站来了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730869&amp;idx=1&amp;sn=edb02e297442b7eddd6e83d841d97f20) `2026-11-29`
+
+## 2026-12-01 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 10 篇
+- **Feed 总量**: 36 篇
+- **累计已抓**: 916 篇
+
+**本次新增：**
+- [让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649808339&amp;idx=1&amp;sn=2e9c890bc411b1419bc589e93718e241) `2026-11-30`
+- [码上 2027，AI Coding 嘉年华核心议程一览](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512972&amp;idx=1&amp;sn=52c12e70c3b6b73c2c3dd4c463c96543) `2026-11-30`
+- [2026年6G发展大会｜小米6G创新成果筑基人车家智联](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247520924&amp;idx=2&amp;sn=f0315cfa03046bcc3d656f2fa20025f2) `2026-11-30`
+- [会指，才看得清：小米开源多模态模型 Xiaomi-Lens-0](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247520924&amp;idx=1&amp;sn=7438823ba0f24bb2e6ce606d08618b04) `2026-11-30`
+- [比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077389&amp;idx=3&amp;sn=1da4ce6e26c108ec5f8ee54c6f864afe) `2026-12-01`
+- [Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077389&amp;idx=2&amp;sn=8f780f4f84a4127c650e980dfb101fc2) `2026-12-01`
+- [前阿里字节大模型核心团队出手：百万美元从零训出一线大模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077389&amp;idx=1&amp;sn=4bc632915933b89ae7f119dc644f6e6f) `2026-12-01`
+- [突发！Dario刚刚官宣推迟下一代Claude训练](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730912&amp;idx=1&amp;sn=2d438f35612572d6b72f075730c561d2) `2026-11-30`
+- [AgentTeams 更新：一键部署自动化 AI 研发团队](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517603&amp;idx=1&amp;sn=03aeab191871dee15f0ada2688240a5d) `2026-11-30`
+- [还有两天，上新](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517573&amp;idx=1&amp;sn=2b82c0bc0ca2271336a32e0513ed1598) `2026-11-30`
