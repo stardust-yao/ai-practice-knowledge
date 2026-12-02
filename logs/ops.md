@@ -2063,3 +2063,21 @@
 - [突发！Dario刚刚官宣推迟下一代Claude训练](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730912&amp;idx=1&amp;sn=2d438f35612572d6b72f075730c561d2) `2026-11-30`
 - [AgentTeams 更新：一键部署自动化 AI 研发团队](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517603&amp;idx=1&amp;sn=03aeab191871dee15f0ada2688240a5d) `2026-11-30`
 - [还有两天，上新](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517573&amp;idx=1&amp;sn=2b82c0bc0ca2271336a32e0513ed1598) `2026-11-30`
+
+## 2026-12-02 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 9 篇
+- **Feed 总量**: 35 篇
+- **累计已抓**: 925 篇
+
+**本次新增：**
+- [优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247524778&amp;idx=2&amp;sn=7089b965cccb2555be5fff9c549a2d3c) `2026-12-01`
+- [AgentKit 实战：从 “能跑” 到 “可信”，让 Skill 经得起生产检验](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247524778&amp;idx=1&amp;sn=4a4780334578a8d6f020a5bf44bc034f) `2026-12-01`
+- [Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512981&amp;idx=1&amp;sn=fb75c04d79ae41f39f89bc3443a9f9a8) `2026-12-01`
+- [AI知识库自进化实践：从对话轨迹到领域资产](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562838&amp;idx=1&amp;sn=0394f40607de82abe2c6e201cd46b12d) `2026-12-02`
+- [刚刚，DeepSeek开源！国产芯片扛起AI推理](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077466&amp;idx=1&amp;sn=64b030e7cc4b7fddb26fc361f5f2b81d) `2026-12-01`
+- [巴菲特去世](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730985&amp;idx=1&amp;sn=0818a35ab911173665e6e9a1d83403f5) `2026-12-02`
+- [DeepSeek重磅开源！一张卡年入百万的秘诀](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730971&amp;idx=1&amp;sn=a737469962fd198bb470f6c62cdf1ba8) `2026-12-01`
+- [微软 VS Code 核心团队的5个AI时代思考](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730958&amp;idx=1&amp;sn=a7343fd24f7101f4e1a694e5af24c0a1) `2026-12-01`
+- [Harness 标准化后，工程师还需要做哪些工程设计和决策](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517629&amp;idx=1&amp;sn=239f3fff9b0f73444da3ea2257199680) `2026-12-01`
