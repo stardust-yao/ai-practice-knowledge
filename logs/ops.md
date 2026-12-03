@@ -2081,3 +2081,20 @@
 - [DeepSeek重磅开源！一张卡年入百万的秘诀](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730971&amp;idx=1&amp;sn=a737469962fd198bb470f6c62cdf1ba8) `2026-12-01`
 - [微软 VS Code 核心团队的5个AI时代思考](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247730958&amp;idx=1&amp;sn=a7343fd24f7101f4e1a694e5af24c0a1) `2026-12-01`
 - [Harness 标准化后，工程师还需要做哪些工程设计和决策](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517629&amp;idx=1&amp;sn=239f3fff9b0f73444da3ea2257199680) `2026-12-01`
+
+## 2026-12-03 18:00:09 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 8 篇
+- **Feed 总量**: 36 篇
+- **累计已抓**: 933 篇
+
+**本次新增：**
+- [三万字长文：大模型百万上下文难在哪里？](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649809928&amp;idx=1&amp;sn=d82cd9ff4350055ddd7e672b5382e876) `2026-12-02`
+- [OpenViking 在 DolphinBench 记忆评测上领先](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525062&amp;idx=2&amp;sn=f9d64a043c3c3f1d7ed903313ca92a29) `2026-12-02`
+- [日志服务 TLS × 火山方舟：让模型调用可查、可复盘、可分析](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525062&amp;idx=1&amp;sn=b60072b4eaee93472e75df95e606d603) `2026-12-02`
+- [AI时代的CI/CD：准入准出Agent的工程实现与演进｜得物技术](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247547918&amp;idx=1&amp;sn=cbb481f8553bb3f76fea9853971c0648) `2026-12-02`
+- [可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077612&amp;idx=3&amp;sn=4e3b81178829945a7926e4b7be587db7) `2026-12-02`
+- [GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077612&amp;idx=2&amp;sn=0d2aa0844495a8b976f126e65a6adbbb) `2026-12-02`
+- [openPangu首发昇腾950低精度训练，全面解锁国产算力潜力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077612&amp;idx=1&amp;sn=158eb3482f0e91037b23b4ca8b424492) `2026-12-02`
+- [Google悄悄大改了多智能体架构！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731028&amp;idx=1&amp;sn=aa9d50f99d2edbb8cb74f74db4bf4f49) `2026-12-02`
