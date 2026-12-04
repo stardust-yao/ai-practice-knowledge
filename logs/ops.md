@@ -2098,3 +2098,23 @@
 - [GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077612&amp;idx=2&amp;sn=0d2aa0844495a8b976f126e65a6adbbb) `2026-12-02`
 - [openPangu首发昇腾950低精度训练，全面解锁国产算力潜力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077612&amp;idx=1&amp;sn=158eb3482f0e91037b23b4ca8b424492) `2026-12-02`
 - [Google悄悄大改了多智能体架构！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731028&amp;idx=1&amp;sn=aa9d50f99d2edbb8cb74f74db4bf4f49) `2026-12-02`
+
+## 2026-12-04 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 11 篇
+- **Feed 总量**: 38 篇
+- **累计已抓**: 944 篇
+
+**本次新增：**
+- [从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践](https://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651783815&amp;idx=1&amp;sn=e7d2e59a709c1cfd0cd38983f33c49e2) `2026-12-03`
+- [VikingDB：企业知识 Agent 复杂检索实战](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525107&amp;idx=2&amp;sn=a5e6428442fed3274603b1bbf85e24e7) `2026-12-03`
+- [「多模态 AI 应用论坛」议程公布](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525107&amp;idx=1&amp;sn=b2c55ad5b13dcd616f58f4896be292ba) `2026-12-03`
+- [如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247512998&amp;idx=1&amp;sn=cae5a3f85d54b8d7b6d8cbefa14e3eae) `2026-12-03`
+- [从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247521011&amp;idx=1&amp;sn=bb0f577d342e205874fa2c1a5ae9e4c8) `2026-12-03`
+- [逼近GPT-6.1！魔芯VideoRSI让27B开源模型在自我进化中学会当导演](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077872&amp;idx=3&amp;sn=7b45d1cb71a0d9e837fcf76266260992) `2026-12-03`
+- [为机器人造出数万个世界，横扫15项导航SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077872&amp;idx=2&amp;sn=734b781a44d891a9abc40230c14f4263) `2026-12-03`
+- [这届「云计算春晚」，Agent站上C位](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651077872&amp;idx=1&amp;sn=a55ea2821520983a7af2fb764ab5544b) `2026-12-03`
+- [刚刚！DeepSeek首次写明：什么时候不开源！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731071&amp;idx=1&amp;sn=169be2bb35f907b514743931fcd854aa) `2026-12-03`
+- [NeurIPS 悉尼闭门局来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731049&amp;idx=1&amp;sn=4511601d879be2bb56bd27b803c9b96f) `2026-12-03`
+- [可读性 vs 准确性：深度解析 Agent 输出越来越“抽象”的成因、代价与解法](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517659&amp;idx=1&amp;sn=7ece69ff79424c144af711c1864fd70f) `2026-12-03`
