@@ -2118,3 +2118,21 @@
 - [刚刚！DeepSeek首次写明：什么时候不开源！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731071&amp;idx=1&amp;sn=169be2bb35f907b514743931fcd854aa) `2026-12-03`
 - [NeurIPS 悉尼闭门局来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731049&amp;idx=1&amp;sn=4511601d879be2bb56bd27b803c9b96f) `2026-12-03`
 - [可读性 vs 准确性：深度解析 Agent 输出越来越“抽象”的成因、代价与解法](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517659&amp;idx=1&amp;sn=7ece69ff79424c144af711c1864fd70f) `2026-12-03`
+
+## 2026-12-05 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 9 篇
+- **Feed 总量**: 35 篇
+- **累计已抓**: 953 篇
+
+**本次新增：**
+- [黎曼猜想被证明之后，人类该做什么？      本次分享由腾讯新闻的苏扬老师，为我们分享黎曼猜想背后的数学突破、AI 发展与信任思考。  困...](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649809976&amp;idx=1&amp;sn=b1b62da938496b8b4e9f708dfc975da0) `2026-12-03`
+- [阿里开源 Qwen4-35B-A3B](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513003&amp;idx=1&amp;sn=5646713f6266e8c7ab0f45302c80c17e) `2026-12-04`
+- [NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078367&amp;idx=3&amp;sn=16d2c6315ba326a40788ee40b6c3eba9) `2026-12-05`
+- [别再把AI当外星生物：DeepMind新论文反击末日论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078367&amp;idx=2&amp;sn=f2dcdb9f299fe2f6235b2d7a283e4dd5) `2026-12-05`
+- [P=BQP传言引爆全网，OpenAI科学家紧急辟谣](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078367&amp;idx=1&amp;sn=62d917d115234b6669ce5509199b4871) `2026-12-05`
+- [视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078299&amp;idx=3&amp;sn=2c257d38ff0e87f9ae26b59f627d3584) `2026-12-04`
+- [尚未公开的密码学突破，让美国国家安全局紧急拉闸](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078299&amp;idx=2&amp;sn=86b826a7d7502c1c052e9b450fae49b0) `2026-12-04`
+- [实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078299&amp;idx=1&amp;sn=7b87b0e078538f991ea708fae12207f3) `2026-12-04`
+- [Agentic RL最难搞的环境合成，保姆教程来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731090&amp;idx=1&amp;sn=5041afb3b0756785b710c1ee1dcaec23) `2026-12-04`
