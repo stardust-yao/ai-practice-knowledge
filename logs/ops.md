@@ -2136,3 +2136,14 @@
 - [尚未公开的密码学突破，让美国国家安全局紧急拉闸](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078299&amp;idx=2&amp;sn=86b826a7d7502c1c052e9b450fae49b0) `2026-12-04`
 - [实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078299&amp;idx=1&amp;sn=7b87b0e078538f991ea708fae12207f3) `2026-12-04`
 - [Agentic RL最难搞的环境合成，保姆教程来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731090&amp;idx=1&amp;sn=5041afb3b0756785b710c1ee1dcaec23) `2026-12-04`
+
+## 2026-12-06 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 2 篇
+- **Feed 总量**: 28 篇
+- **累计已抓**: 955 篇
+
+**本次新增：**
+- [终于！我们把DeepSeek超级Agent用明白了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731106&amp;idx=1&amp;sn=65d98cfb318789ec366a9d2b6c042cd7) `2026-12-05`
+- [Super-agent 架构在企业级分布式场景下的实践](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517673&amp;idx=1&amp;sn=a7fcdadcf2f89809363a6fad912bec03) `2026-12-05`
