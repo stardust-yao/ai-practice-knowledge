@@ -2147,3 +2147,17 @@
 **本次新增：**
 - [终于！我们把DeepSeek超级Agent用明白了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731106&amp;idx=1&amp;sn=65d98cfb318789ec366a9d2b6c042cd7) `2026-12-05`
 - [Super-agent 架构在企业级分布式场景下的实践](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517673&amp;idx=1&amp;sn=a7fcdadcf2f89809363a6fad912bec03) `2026-12-05`
+
+## 2026-12-07 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 5 篇
+- **Feed 总量**: 31 篇
+- **累计已抓**: 960 篇
+
+**本次新增：**
+- [不是，AI怎么先过上我想要的人生了？](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810005&amp;idx=1&amp;sn=5f8514d30a43cd01eba5be402aba38ad) `2026-12-06`
+- [NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=3&amp;sn=820a791c93e190f2322f493fefc80dfc) `2026-12-06`
+- [GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=2&amp;sn=93564b678b50e517ed0b8e95b5057763) `2026-12-06`
+- [全栈国产、模型开源、训练直播，一家央企的大模型新玩法](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=1&amp;sn=c1c48be47234a1b1e51212aefe9f77a2) `2026-12-06`
+- [全网爆火的Hello-Agents出续作了！从零做出智能体！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731140&amp;idx=1&amp;sn=b0b3b0d8f5f00e44e21555494ed3882f) `2026-12-06`
