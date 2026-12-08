@@ -2161,3 +2161,19 @@
 - [GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=2&amp;sn=93564b678b50e517ed0b8e95b5057763) `2026-12-06`
 - [全栈国产、模型开源、训练直播，一家央企的大模型新玩法](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078644&amp;idx=1&amp;sn=c1c48be47234a1b1e51212aefe9f77a2) `2026-12-06`
 - [全网爆火的Hello-Agents出续作了！从零做出智能体！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731140&amp;idx=1&amp;sn=b0b3b0d8f5f00e44e21555494ed3882f) `2026-12-06`
+
+## 2026-12-08 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 7 篇
+- **Feed 总量**: 32 篇
+- **累计已抓**: 967 篇
+
+**本次新增：**
+- [Super Agent到底「超级」在哪？一文拆解核心能力与架构](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810062&amp;idx=1&amp;sn=0bc4ee2a7a51e1a9dfaf2ae3d02638c0) `2026-12-07`
+- [LoomFormer：当Transformer学会逐Token重织回路](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078752&amp;idx=3&amp;sn=68799fae734093826e46f6784327fe77) `2026-12-07`
+- [奥特曼最新访谈：在AI行业，想成功就别把自己搞疯](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078752&amp;idx=2&amp;sn=be6b9052039e646516ba0de8bd63a45a) `2026-12-07`
+- [国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078752&amp;idx=1&amp;sn=dedbe4e81488ef1684307de2218b6d78) `2026-12-07`
+- [这几天，硅谷这篇讲Agent的文章刷屏了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731189&amp;idx=1&amp;sn=cc19ec9acdabadef5d9e2aa0118dcb6c) `2026-12-07`
+- [全网爆火的 Hello-Agents 出续作了！🤖](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731158&amp;idx=1&amp;sn=8275583fde321c77d0375674a7ef040e) `2026-12-07`
+- [62个智能体、10个智能体协作团队，远东控股的企业智能实践](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517714&amp;idx=1&amp;sn=0c738e71398101141e6ebe72adc6f9a1) `2026-12-07`
