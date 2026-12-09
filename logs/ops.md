@@ -2177,3 +2177,22 @@
 - [这几天，硅谷这篇讲Agent的文章刷屏了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731189&amp;idx=1&amp;sn=cc19ec9acdabadef5d9e2aa0118dcb6c) `2026-12-07`
 - [全网爆火的 Hello-Agents 出续作了！🤖](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731158&amp;idx=1&amp;sn=8275583fde321c77d0375674a7ef040e) `2026-12-07`
 - [62个智能体、10个智能体协作团队，远东控股的企业智能实践](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517714&amp;idx=1&amp;sn=0c738e71398101141e6ebe72adc6f9a1) `2026-12-07`
+
+## 2026-12-09 18:00:05 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 10 篇
+- **Feed 总量**: 36 篇
+- **累计已抓**: 977 篇
+
+**本次新增：**
+- [AI时代的《人月神话》](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810115&amp;idx=1&amp;sn=fb3cf27ceb545db353d495b50e8a1380) `2026-12-08`
+- [任务一多，就得排队等？Agent Plan × CUA，让多件事同时推进](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525158&amp;idx=2&amp;sn=2788ea54ac370c3f867b378bad595492) `2026-12-08`
+- [从 Interoperable Context 看 AI Agent 演进：跨工具上下文底座该如何落地？](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525158&amp;idx=1&amp;sn=34fbd4652701d4389eac7587c9457c47) `2026-12-08`
+- [小米澎湃智能制造平台：让 AI 融入生产，推动工厂持续进化](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247521026&amp;idx=1&amp;sn=63ce313ba6e61fd3e2587dccad97ea20) `2026-12-08`
+- [NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078949&amp;idx=3&amp;sn=1c5fc08ba405846ace7e0247c22c0e8e) `2026-12-08`
+- [6000余支团队角逐AI创新！第三届「兴智杯」总决赛深圳龙岗收官](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078949&amp;idx=2&amp;sn=9321bc9e7efd4a9ad8bf924dc64a7591) `2026-12-08`
+- [刚刚，具身Scaling Law被改写！500小时跑赢5000小时](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651078949&amp;idx=1&amp;sn=a251fd046648e09c4eadaa1efa6713b6) `2026-12-08`
+- [吴恩达开新课了！1小时上手 Agent Harness！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731266&amp;idx=1&amp;sn=462262d99f812a4899628c8b2e7c8d77) `2026-12-08`
+- [Datawhale邀你相聚2026魔搭开发者大会！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731249&amp;idx=1&amp;sn=4cbd61ea1d2c56e5b64e882744d5fb37) `2026-12-08`
+- [自持 Agent 快速接入外部协作，Agent 的纳管实践](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517722&amp;idx=1&amp;sn=1576f1a60a9b9b9198fb6a2c712affbe) `2026-12-08`
