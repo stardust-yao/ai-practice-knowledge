@@ -2196,3 +2196,21 @@
 - [吴恩达开新课了！1小时上手 Agent Harness！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731266&amp;idx=1&amp;sn=462262d99f812a4899628c8b2e7c8d77) `2026-12-08`
 - [Datawhale邀你相聚2026魔搭开发者大会！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731249&amp;idx=1&amp;sn=4cbd61ea1d2c56e5b64e882744d5fb37) `2026-12-08`
 - [自持 Agent 快速接入外部协作，Agent 的纳管实践](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517722&amp;idx=1&amp;sn=1576f1a60a9b9b9198fb6a2c712affbe) `2026-12-08`
+
+## 2026-12-10 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 9 篇
+- **Feed 总量**: 35 篇
+- **累计已抓**: 986 篇
+
+**本次新增：**
+- [Hy3D PolyGen 3.0 上线，一键直出美术级低模](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810137&amp;idx=1&amp;sn=ab461531eaab5c72de0bdfa92fa2e3e6) `2026-12-09`
+- [让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践](https://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651783852&amp;idx=1&amp;sn=672ba219c17bd2e39b25e29645f91136) `2026-12-10`
+- [从代码生成到可信交付：奇异果研发Hub实践](https://mp.weixin.qq.com/s?__biz=MzI0MjczMjM2NA==&amp;mid=2247499664&amp;idx=1&amp;sn=29c743a1c972d3a014911f809179cd97) `2026-12-10`
+- [得物 Text2SQL 的 HITL 实战：从一次选表看暂停与恢复](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247547953&amp;idx=1&amp;sn=69fc34bdae8c06ebce5cc5ffd757bec9) `2026-12-09`
+- [长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079314&amp;idx=3&amp;sn=4957744bfe273206f7b4e1cff505009b) `2026-12-09`
+- [不到5小时，Claude找到一颗新候选矮行星](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079314&amp;idx=2&amp;sn=55e9a0084075ba4ec926d10c9a3e8b2f) `2026-12-09`
+- [算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079314&amp;idx=1&amp;sn=10a29303aa4dcf8823d6a34b31d62332) `2026-12-09`
+- [首次How-Agentic开课了！十二月最丰富组队学习来了🥳（多达16个课程）](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731348&amp;idx=1&amp;sn=e2dd032bcd3fd451634ad97e166ac9f0) `2026-12-09`
+- [绝味的硬骨头，不全在鸭脖里](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517728&amp;idx=1&amp;sn=40576c7009c05eb68b4c7c21ac07a680) `2026-12-09`
