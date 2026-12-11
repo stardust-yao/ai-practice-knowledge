@@ -2214,3 +2214,27 @@
 - [算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079314&amp;idx=1&amp;sn=10a29303aa4dcf8823d6a34b31d62332) `2026-12-09`
 - [首次How-Agentic开课了！十二月最丰富组队学习来了🥳（多达16个课程）](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731348&amp;idx=1&amp;sn=e2dd032bcd3fd451634ad97e166ac9f0) `2026-12-09`
 - [绝味的硬骨头，不全在鸭脖里](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517728&amp;idx=1&amp;sn=40576c7009c05eb68b4c7c21ac07a680) `2026-12-09`
+
+## 2026-12-11 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 15 篇
+- **Feed 总量**: 41 篇
+- **累计已抓**: 1001 篇
+
+**本次新增：**
+- [哪些话一出现，鹅厂员工就知道是AI写的？](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810161&amp;idx=1&amp;sn=efce2080b732cc27a999ec31f5b2877c) `2026-12-10`
+- [EFS Agentic Workspace，面向 AI Agent 的高性能文件工作区](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525515&amp;idx=3&amp;sn=f3ca0b777459d24155c3a7b58a05e4f6) `2026-12-10`
+- [OpenViking 内容理解大模型，刷新 OmniDocBench SOTA 记录](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525515&amp;idx=2&amp;sn=db6f527a77589b1d82909f6658404297) `2026-12-10`
+- [硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525515&amp;idx=1&amp;sn=f12cd7b5ef6ae532a07105f7cd182afb) `2026-12-10`
+- [EUCC认证背后：字节跳动服务器的安全建设之路](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525329&amp;idx=2&amp;sn=9e7fdf32ad2c26d93c758b7173927caa) `2026-12-09`
+- [酷开科技 × AgentKit：2 亿终端背后的 Agent 观测评测一体化实践](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525329&amp;idx=1&amp;sn=0ee7b26f929f79d5530400cea24628d4) `2026-12-09`
+- [可规模化的 Verifier 是 RSI 的核心：通过实战讲述如何使用形式化验证与 Critic Model 驾驭 Agent Swarm（纯干货）](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513085&amp;idx=1&amp;sn=acd5d6c73c3f82b7c5191a9ab3b4fe75) `2026-12-10`
+- [Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079922&amp;idx=3&amp;sn=f37cbf59c6063f28ac55143b62e52b7e) `2026-12-11`
+- [openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079922&amp;idx=2&amp;sn=656428d64dfec5f294978331cbdc96e5) `2026-12-11`
+- [aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079922&amp;idx=1&amp;sn=22b202010e718c4dc5f167ff2659ba05) `2026-12-11`
+- [破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079876&amp;idx=3&amp;sn=8361fb1f06cd719b3b7d2dc9f98cae09) `2026-12-10`
+- [罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079876&amp;idx=2&amp;sn=5264479a214c363552bd1944fd416439) `2026-12-10`
+- [具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079876&amp;idx=1&amp;sn=cf398d43525ba243c6fc58fc4c8eb36e) `2026-12-10`
+- [斯坦福CS336中文版，69集视频来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731359&amp;idx=1&amp;sn=3d763906a2fac3e9670d73f8b40d5815) `2026-12-10`
+- [Agent 开发者调研报告，2026年最新](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517756&amp;idx=1&amp;sn=21866d70fcaf888cdf06cc765ec61ec4) `2026-12-10`
