@@ -2238,3 +2238,20 @@
 - [具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651079876&amp;idx=1&amp;sn=cf398d43525ba243c6fc58fc4c8eb36e) `2026-12-10`
 - [斯坦福CS336中文版，69集视频来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731359&amp;idx=1&amp;sn=3d763906a2fac3e9670d73f8b40d5815) `2026-12-10`
 - [Agent 开发者调研报告，2026年最新](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517756&amp;idx=1&amp;sn=21866d70fcaf888cdf06cc765ec61ec4) `2026-12-10`
+
+## 2026-12-12 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 8 篇
+- **Feed 总量**: 34 篇
+- **累计已抓**: 1009 篇
+
+**本次新增：**
+- [微信业务是如何训练大模型的？一文读懂 GCore 训练框架](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810162&amp;idx=1&amp;sn=882d2ca1456890bf3ea4bb5b940a96f0) `2026-12-11`
+- [不建图谱、不用向量库，9B开源模型写代码读懂一周长视频](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=3&amp;sn=a8d163224582fdd03323d0b28ffe38bb) `2026-12-12`
+- [正面硬刚Runway！中国团队拿下SIGGRAPH Asia大奖，首度公开「单卡实时世界模型」底层秘密](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=2&amp;sn=8ca7e11e450c4a99c7b6c6eed4663ae4) `2026-12-12`
+- [速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080178&amp;idx=1&amp;sn=682b28793807fbe176c0e90a603856aa) `2026-12-12`
+- [我们开源了一个去AI味的Skill，一行命令装进Agent！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731429&amp;idx=1&amp;sn=2dfa835c40d6c505008f5d89e6401001) `2026-12-11`
+- [杭州年底最重磅的AI聚会来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731411&amp;idx=1&amp;sn=28f4e1c8c103c0caf04ecd17ed629485) `2026-12-11`
+- [OpenAI 来中国了，首家全资子公司落地上海](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731401&amp;idx=1&amp;sn=b72d2aef2f9a549461c0c844376e42bc) `2026-12-11`
+- [Durable Runtime：正在成为新的 Agent 运行基础设施](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517773&amp;idx=1&amp;sn=98d62eac32cef4a9f1e012805c945a4d) `2026-12-11`
