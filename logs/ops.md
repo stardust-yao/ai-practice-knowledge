@@ -2255,3 +2255,16 @@
 - [杭州年底最重磅的AI聚会来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731411&amp;idx=1&amp;sn=28f4e1c8c103c0caf04ecd17ed629485) `2026-12-11`
 - [OpenAI 来中国了，首家全资子公司落地上海](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731401&amp;idx=1&amp;sn=b72d2aef2f9a549461c0c844376e42bc) `2026-12-11`
 - [Durable Runtime：正在成为新的 Agent 运行基础设施](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517773&amp;idx=1&amp;sn=98d62eac32cef4a9f1e012805c945a4d) `2026-12-11`
+
+## 2026-12-13 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 4 篇
+- **Feed 总量**: 31 篇
+- **累计已抓**: 1013 篇
+
+**本次新增：**
+- [机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080250&amp;idx=3&amp;sn=b11c2cb48c36d34918a39660b7191016) `2026-12-13`
+- [显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080250&amp;idx=2&amp;sn=3cf8c21b75d590c01786a27da71f525a) `2026-12-13`
+- [OpenAI震撼首发！AI开始创造人类读不懂的数学理论了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080250&amp;idx=1&amp;sn=cfca41defa816705678682eed0dac5bf) `2026-12-13`
+- [重磅！Anthropic 公开企业 Agent 落地手册！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731556&amp;idx=1&amp;sn=25cb3995bc1328230923a35e766c5857) `2026-12-13`
