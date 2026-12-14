@@ -2268,3 +2268,13 @@
 - [显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080250&amp;idx=2&amp;sn=3cf8c21b75d590c01786a27da71f525a) `2026-12-13`
 - [OpenAI震撼首发！AI开始创造人类读不懂的数学理论了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080250&amp;idx=1&amp;sn=cfca41defa816705678682eed0dac5bf) `2026-12-13`
 - [重磅！Anthropic 公开企业 Agent 落地手册！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731556&amp;idx=1&amp;sn=25cb3995bc1328230923a35e766c5857) `2026-12-13`
+
+## 2026-12-14 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 1 篇
+- **Feed 总量**: 28 篇
+- **累计已抓**: 1014 篇
+
+**本次新增：**
+- [让 Agent 持续做好一件事，实操指南来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731581&amp;idx=1&amp;sn=035c333efabfe7100c654df11cf997fa) `2026-12-13`
