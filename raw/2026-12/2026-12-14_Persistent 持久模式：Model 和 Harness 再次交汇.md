@@ -1,0 +1,56 @@
+---
+title: Persistent 持久模式：Model 和 Harness 再次交汇
+date: 2026-12-14
+source: https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517781&amp;idx=1&amp;sn=0cd35b9f441a7ccd5bdc88e59c3177c2
+account: 阿里巴巴中间件
+fetched_at: 2026-12-15 18:00:04 CST
+article_id: 0cd35b9f441a7ccd5bdc88e59c3177c2
+---
+
+阿里云 AgentCore 2026-12-14 10:05 浙江
+
+  
+  
+*[图片]*
+
+  
+Agent 正从单次任务执行走向持续承担目标的方向演进。
+
+  
+今年9月底，我们开源了阿里云智能体工程白皮书[https://github.com/aliyun/ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook)，初衷是对 Agent 工程领域的发展和团队实践，进行及时的总结。这些沉淀，不仅能作为团队内协作过程中的一种共识，也希望能成为与外界企业和开发者交流的载体。
+
+*[图片]*
+
+开源的另一个原因是为了应对领域的快速变化，随时随地更新内容，以保持敏捷。比如，项目发布后，我们新增了多个专题，包括决策模型、Personal Agent、FDE 等。目前，章节合计76篇（开源后净增33篇），文字合计56.1万（开源后净增21.8万）。
+
+开源至今的2个多月后，得益于模型能力的提升，我们发现 Agent 正从单次任务执行走向持续承担目标的方向演进，包括持续在线、围绕目标行动、从反馈中改进，并支持多人多端协作和可控的运行身份，即 Persistent Agent，Human-in-the-loop 的成分越来越低。
+
+几天前，GPT 6.3 Astra 发布了 Persistent Mode，Beta 版允许模型 24小时不间断的自主推进任务、优化结果，相信开源模型不久也会提供 Persistent Mode 的能力。但企业构建 Persistent Agent 的过程中，工程挑战会被进一步放大。
+
+因此，我们将于近期启动阿里云智能体工程白皮书 v2 的升级工作，围绕 Persistent Agent，重新解构智能体工程。
+
+此前，我们已经在 AgentScope Durable 中分享了我们在 Persistent Agent 上的工程实践。
+
+AgentScope Durable 分为三层职责，分别**承载推理循环、上下文管理与持久执行，应用可以按需要组合这些能力。**
+
+*[图片]*
+
+- ReActAgent 负责推理循环，包括模型的自主推理、行动，再根据结果继续推理。
+- HarnessAgent 负责组织上下文，包括上下文压缩、长期记忆、工作区和Skills，以及子 Agent 等。
+- Durable 则负责任务如何被受理、跨实例的恢复、调用异步工具、进行持久等待、交付结果，以及事件重放，提供持久存储等。
+
+Durable 将推理侧称为 Brain，将工具执行侧称为 Hands。Brain 保留 Harness、上下文和决策过程，通过工具绑定选择 Executor；Hands 接收调用，管理原执行的状态与输出，并在对应 Sandbox 或外部系统中完成工作。模型发起工具调用前，仍然经过原生权限检查。
+
+*[图片]*
+
+在这套架构之上，AgentScope Durable 提供了请求排队与执行中插话、Session 断线重连与会话重放、长耗时工具异步执行与精准恢复、长任务中断后的事件唤醒与自动认领，以及用 Thread 同时推进修复与独立审查等能力。这些是对实现 Persistent Agent 的具体能力项。
+
+但仅仅是从框架侧实现持久执行，还远远不够，还需要推理、上下文能力、应用提供的事件接入、业务调度和消息交付，才是完整的持续服务链路。此时，Harness 的使命已经越加清晰，不止是“缰绳”，而是和 Model 一起相向而行。
+
+v2 版白皮书将按照 Build → Run → Observe → Govern 展开，完整覆盖 Persistent Agent 的工程实践。领域仍然在快速变化，我们会继续通过开源，把新的技术进展和团队实践及时沉淀下来。
+
+相比给出一套固定的答案，我们更希望形成一套可以随着实践不断完善的工程认知。
+
+[阅读原文](https://github.com/aliyun/ai-agent-handbook)
+
+[跳转微信打开](https://wechat2rss.xlab.app/link-proxy/?k=6d05ab53&r=1&u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3F__biz%3DMzcwOTMzMTQyMA%3D%3D%26mid%3D2247517781%26idx%3D1%26sn%3D0cd35b9f441a7ccd5bdc88e59c3177c2)

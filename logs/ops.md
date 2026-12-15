@@ -2278,3 +2278,24 @@
 
 **本次新增：**
 - [让 Agent 持续做好一件事，实操指南来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731581&amp;idx=1&amp;sn=035c333efabfe7100c654df11cf997fa) `2026-12-13`
+
+## 2026-12-15 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 12 篇
+- **Feed 总量**: 40 篇
+- **累计已抓**: 1026 篇
+
+**本次新增：**
+- [大家都在用AI写代码，我们却用AI删掉了30万行代码](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649810914&amp;idx=1&amp;sn=96c511faf3048a85d0636c221519ad63) `2026-12-14`
+- [2026 JueJinXLab 年度大会｜AI 带来的新生意，12·26 深圳见](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525659&amp;idx=1&amp;sn=6819a032b27fc0c1b9d4223d834f6230) `2026-12-14`
+- [得物技术2026顶会论文一览](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247547965&amp;idx=1&amp;sn=87d48e13b46e948d9270e1bfcdf736e1) `2026-12-14`
+- [数字对上≠真复现！Google提出ReproBridge重塑论文复现评测](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080768&amp;idx=3&amp;sn=374471481690576f3dc3eed9e4c8ce42) `2026-12-15`
+- [当5个AI在没有人类的互联网中醒来...](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080768&amp;idx=2&amp;sn=8bb127b491068bd036865b40d738a813) `2026-12-15`
+- [单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080768&amp;idx=1&amp;sn=14f7d9ba9ce2e2abde68f0630247962a) `2026-12-15`
+- [刚刚，DeepSeek更新V4.1-Flash-1214](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080703&amp;idx=1&amp;sn=5678453959baf6b3e93d3e929016a92e) `2026-12-14`
+- [墨奇智能MoRA-World：机器人自己的「虚拟练兵场」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080622&amp;idx=2&amp;sn=0e60c333545ea91020bed7a350ff760d) `2026-12-14`
+- [带团队这次我选TRAE！专业岗位全配齐，7×24小时在线协作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080622&amp;idx=1&amp;sn=1f1f3436cbb69c04b1670e017acdb3cb) `2026-12-14`
+- [Datawhale FDE会客厅第三期来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731621&amp;idx=1&amp;sn=97ac1fc822d00c5fc6851569d1d71cf0) `2026-12-14`
+- [刚刚！DeepSeek重磅更新，秒变控制电脑神器！（附教程）](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731620&amp;idx=1&amp;sn=1477339d96c883dea5d53d2f7785d4ce) `2026-12-14`
+- [Persistent 持久模式：Model 和 Harness 再次交汇](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517781&amp;idx=1&amp;sn=0cd35b9f441a7ccd5bdc88e59c3177c2) `2026-12-14`
