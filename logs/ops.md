@@ -2299,3 +2299,18 @@
 - [Datawhale FDE会客厅第三期来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731621&amp;idx=1&amp;sn=97ac1fc822d00c5fc6851569d1d71cf0) `2026-12-14`
 - [刚刚！DeepSeek重磅更新，秒变控制电脑神器！（附教程）](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731620&amp;idx=1&amp;sn=1477339d96c883dea5d53d2f7785d4ce) `2026-12-14`
 - [Persistent 持久模式：Model 和 Harness 再次交汇](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517781&amp;idx=1&amp;sn=0cd35b9f441a7ccd5bdc88e59c3177c2) `2026-12-14`
+
+## 2026-12-16 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 6 篇
+- **Feed 总量**: 33 篇
+- **累计已抓**: 1032 篇
+
+**本次新增：**
+- [拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812201&amp;idx=1&amp;sn=226122852dd68a08a44d2f2d4f7a39ce) `2026-12-15`
+- [用豆包工作剪视频：火山引擎 AI MediaKit Skill 让剪辑更轻松](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525541&amp;idx=1&amp;sn=c7b59fe9c5be553c99cd9a634f195e23) `2026-12-15`
+- [如何用 Agent Swarm 在 20 天内迭代 70 个模型版本](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247562999&amp;idx=1&amp;sn=56368ee67a25bf85326ec58e4ec0efbd) `2026-12-16`
+- [OpenAI宣称解决比尔猜想，并再证费马大定理](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080881&amp;idx=1&amp;sn=92cbb0309458d8d3b47b02a145e2d732) `2026-12-15`
+- [OpenAI Skydive一夜爆火，我们整理了11个最火新玩法！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731702&amp;idx=1&amp;sn=838b1bdf90451d39a1e06b1c3ab6493f) `2026-12-15`
+- [RSI 时代下 Agent 架构选型与调优的思考、经验、方法论](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517795&amp;idx=1&amp;sn=29bf7bb8d61d3a78780c68a5567b5995) `2026-12-15`
