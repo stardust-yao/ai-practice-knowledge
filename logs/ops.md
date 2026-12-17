@@ -2314,3 +2314,23 @@
 - [OpenAI宣称解决比尔猜想，并再证费马大定理](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651080881&amp;idx=1&amp;sn=92cbb0309458d8d3b47b02a145e2d732) `2026-12-15`
 - [OpenAI Skydive一夜爆火，我们整理了11个最火新玩法！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731702&amp;idx=1&amp;sn=838b1bdf90451d39a1e06b1c3ab6493f) `2026-12-15`
 - [RSI 时代下 Agent 架构选型与调优的思考、经验、方法论](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517795&amp;idx=1&amp;sn=29bf7bb8d61d3a78780c68a5567b5995) `2026-12-15`
+
+## 2026-12-17 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 11 篇
+- **Feed 总量**: 37 篇
+- **累计已抓**: 1043 篇
+
+**本次新增：**
+- [模型够聪明了，Agent 为什么还在答错数？](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812203&amp;idx=1&amp;sn=2fbb49798d509f56c8b169787ce5d02d) `2026-12-16`
+- [工作交给 Agent，如何保护敏感数据？](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525692&amp;idx=1&amp;sn=7b0a1cfbf9cba8392358d9324cdb46f8) `2026-12-16`
+- [Qwen-SVG：统一代码表征，码出万形万声](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513100&amp;idx=1&amp;sn=aa328f15757365ee6fee2d285fa52ca2) `2026-12-16`
+- [小米手机射频团队论文再次入选 IEDM 2026](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247521041&amp;idx=1&amp;sn=2af4757bd66c50446d5b7fe56863e741) `2026-12-16`
+- [Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247563022&amp;idx=1&amp;sn=8b47552a659ef0ac38a169b1b8282264) `2026-12-17`
+- [从 ClickHouse 到 StarRocks：爱奇艺大规模 OLAP 迁移实践](https://mp.weixin.qq.com/s?__biz=MzI0MjczMjM2NA==&amp;mid=2247499679&amp;idx=1&amp;sn=37c5e151160e94403d800d49682889b4) `2026-12-17`
+- [AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247547976&amp;idx=1&amp;sn=5f5c6e6000aad71340e5d357a73894a2) `2026-12-16`
+- [用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=3&amp;sn=131163c4ff76babb58fc6d7121ad76ba) `2026-12-16`
+- [Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=2&amp;sn=1b67ebd1fc90ac938ca1f70d485afd06) `2026-12-16`
+- [火山引擎亮出Managed Agents！一个API搞定Agent托管](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=1&amp;sn=e8fb054b654d0b4080d73bd880194be8) `2026-12-16`
+- [这是一篇把&#34;Computer Use&#34;讲明白的科普级综述！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731719&amp;idx=1&amp;sn=3ba78abc3832112c3af16aa1a145a152) `2026-12-16`
