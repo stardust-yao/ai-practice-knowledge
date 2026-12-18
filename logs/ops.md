@@ -2334,3 +2334,23 @@
 - [Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=2&amp;sn=1b67ebd1fc90ac938ca1f70d485afd06) `2026-12-16`
 - [火山引擎亮出Managed Agents！一个API搞定Agent托管](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081103&amp;idx=1&amp;sn=e8fb054b654d0b4080d73bd880194be8) `2026-12-16`
 - [这是一篇把&#34;Computer Use&#34;讲明白的科普级综述！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731719&amp;idx=1&amp;sn=3ba78abc3832112c3af16aa1a145a152) `2026-12-16`
+
+## 2026-12-18 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 11 篇
+- **Feed 总量**: 36 篇
+- **累计已抓**: 1054 篇
+
+**本次新增：**
+- [对于 personal agent 的一些思考...          我是Shirley，一名来自WorkBuddy的产品经理，我从上海搬到深圳的第一天，我的 AI 个人助理...](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812204&amp;idx=1&amp;sn=86d8e752facfda3a55c63a2832dfe78a) `2026-12-17`
+- [OpenViking 团队协作：让团队里的每个 Agent 共享同一份上下文](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525800&amp;idx=2&amp;sn=536c0ddc6d3a9daad2b15b60016f00f4) `2026-12-17`
+- [Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525800&amp;idx=1&amp;sn=9731a7d405366681edb38dddaeee59ac) `2026-12-17`
+- [技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513122&amp;idx=1&amp;sn=f01df2579975e6d8e7222a7e8df93758) `2026-12-17`
+- [B站 X 昇腾：为多语言情感语音模型 IndexTTS 2.5 训练提效](https://mp.weixin.qq.com/s?__biz=Mzg3Njc0NTgwMg==&amp;mid=2247504468&amp;idx=1&amp;sn=287d5c0664d99b3a3153557d4ec90276) `2026-12-18`
+- [6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081201&amp;idx=3&amp;sn=2cca0ef0a732a635b178ab59dafea7b7) `2026-12-17`
+- [比肩ElevenLabs！清华系语音大模型LingX-TTS 2.0冲上全球第四](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081201&amp;idx=2&amp;sn=33d4d01a38ec1b9b7490f048a2a2f34a) `2026-12-17`
+- [AI音乐SOTA模型开源，ACE Music v1技术秘密大公开](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081201&amp;idx=1&amp;sn=5105fb13ee35c9da886f21a3283462da) `2026-12-17`
+- [60万奖金！这次OPC能力大赛，新增FDE揭榜赛道！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731759&amp;idx=1&amp;sn=c4736800f77d7148b7567a313ddf0677) `2026-12-17`
+- [AgentCore + HappyWan：搭建 AI 视频创作团队](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517814&amp;idx=1&amp;sn=3390dba72136d3443e27e0dab5105d27) `2026-12-17`
+- [算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517801&amp;idx=1&amp;sn=326168183bd16721d6d27bdc9e0c9b5c) `2026-12-16`
