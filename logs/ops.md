@@ -2354,3 +2354,22 @@
 - [60万奖金！这次OPC能力大赛，新增FDE揭榜赛道！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731759&amp;idx=1&amp;sn=c4736800f77d7148b7567a313ddf0677) `2026-12-17`
 - [AgentCore + HappyWan：搭建 AI 视频创作团队](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517814&amp;idx=1&amp;sn=3390dba72136d3443e27e0dab5105d27) `2026-12-17`
 - [算法、数据与 Infra 的年终思考：可规模化的 Verifier 是 RSI 的核心](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517801&amp;idx=1&amp;sn=326168183bd16721d6d27bdc9e0c9b5c) `2026-12-16`
+
+## 2026-12-19 18:00:06 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 10 篇
+- **Feed 总量**: 34 篇
+- **累计已抓**: 1064 篇
+
+**本次新增：**
+- [按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812211&amp;idx=1&amp;sn=f7a675689d737f06437d4624c8552cf3) `2026-12-18`
+- [梁汝波：坚定投入AI，把模型能力转化为客户的创造力](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525811&amp;idx=1&amp;sn=86715dabdc05b04787e711a075e12801) `2026-12-18`
+- [Seed for Seed 背后的 Agent 底座：](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525805&amp;idx=1&amp;sn=a5ef98fc321da763b589b5c5c424ab37) `2026-12-17`
+- [从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513136&amp;idx=1&amp;sn=0c5e378584736db41a906997c338e391) `2026-12-18`
+- [小米大模型、具身智能等技术成果入选 AAAI 2027](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247521061&amp;idx=1&amp;sn=f906199650a0fb0097a83333b3146eb2) `2026-12-18`
+- [从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247563032&amp;idx=1&amp;sn=3e2e27550f737276d7b0819f5512e78d) `2026-12-18`
+- [GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081517&amp;idx=3&amp;sn=f3bc12234828fe9d9d7331f8c51af7f0) `2026-12-18`
+- [「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081517&amp;idx=2&amp;sn=407f21c2f10daeccc84124d43530f99c) `2026-12-18`
+- [GPT-6.3 Astra封神视频，被打假了？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081517&amp;idx=1&amp;sn=27cf0b9c4717258299d2b946edf38336) `2026-12-18`
+- [DeepSeek Harness 最实用的 8个神级插件来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731772&amp;idx=1&amp;sn=1fe7f223fffd4dad1561467d49e4aabe) `2026-12-18`
