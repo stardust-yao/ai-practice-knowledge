@@ -2373,3 +2373,16 @@
 - [「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081517&amp;idx=2&amp;sn=407f21c2f10daeccc84124d43530f99c) `2026-12-18`
 - [GPT-6.3 Astra封神视频，被打假了？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081517&amp;idx=1&amp;sn=27cf0b9c4717258299d2b946edf38336) `2026-12-18`
 - [DeepSeek Harness 最实用的 8个神级插件来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731772&amp;idx=1&amp;sn=1fe7f223fffd4dad1561467d49e4aabe) `2026-12-18`
+
+## 2026-12-20 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 4 篇
+- **Feed 总量**: 28 篇
+- **累计已抓**: 1068 篇
+
+**本次新增：**
+- [告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081636&amp;idx=3&amp;sn=1c1add7e9f9d85e1ac79d2edf52d4889) `2026-12-19`
+- [OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081636&amp;idx=2&amp;sn=40889a8b21bd1af8504642af250c0237) `2026-12-19`
+- [Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081636&amp;idx=1&amp;sn=d6a365108a60ae9c5afb2474b144314f) `2026-12-19`
+- [重磅！Datawhale 独家对谈 VS Code 团队，完整实录来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731800&amp;idx=1&amp;sn=791f18f37114c15a0cb94544f58f19fd) `2026-12-20`
