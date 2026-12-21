@@ -2386,3 +2386,16 @@
 - [OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081636&amp;idx=2&amp;sn=40889a8b21bd1af8504642af250c0237) `2026-12-19`
 - [Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081636&amp;idx=1&amp;sn=d6a365108a60ae9c5afb2474b144314f) `2026-12-19`
 - [重磅！Datawhale 独家对谈 VS Code 团队，完整实录来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731800&amp;idx=1&amp;sn=791f18f37114c15a0cb94544f58f19fd) `2026-12-20`
+
+## 2026-12-21 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 4 篇
+- **Feed 总量**: 27 篇
+- **累计已抓**: 1072 篇
+
+**本次新增：**
+- [全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081732&amp;idx=3&amp;sn=bc5abf9093a0c25a9940330c7b2814e8) `2026-12-20`
+- [突发！OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081732&amp;idx=2&amp;sn=5ec79274e05212e4d42b572a1318f83d) `2026-12-20`
+- [三体问题连粗算都难！GPT-6.2 Astra助攻MIT找到证明](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081732&amp;idx=1&amp;sn=89d35c58c8618f7fce1a1e0770f1a84c) `2026-12-20`
+- [提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731834&amp;idx=1&amp;sn=cb2aefa5c6ce148061ef2a934fe4ff53) `2026-12-20`
