@@ -2399,3 +2399,17 @@
 - [突发！OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081732&amp;idx=2&amp;sn=5ec79274e05212e4d42b572a1318f83d) `2026-12-20`
 - [三体问题连粗算都难！GPT-6.2 Astra助攻MIT找到证明](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081732&amp;idx=1&amp;sn=89d35c58c8618f7fce1a1e0770f1a84c) `2026-12-20`
 - [提供实习证明和奖学金！面向本科生、研究生的 AI 冬令营来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731834&amp;idx=1&amp;sn=cb2aefa5c6ce148061ef2a934fe4ff53) `2026-12-20`
+
+## 2026-12-22 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 5 篇
+- **Feed 总量**: 28 篇
+- **累计已抓**: 1077 篇
+
+**本次新增：**
+- [业务负债与身体负债](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812244&amp;idx=1&amp;sn=5c79862d1b7189481002b166836f5f0b) `2026-12-21`
+- [T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081869&amp;idx=3&amp;sn=8e918c930931ecd219c0eade39d51105) `2026-12-21`
+- [平均年龄25岁，见证华人AI青年创新力量｜2026云程奖颁奖典礼暨云程After Party](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081869&amp;idx=2&amp;sn=63e983cb87c51447a5ee4aa67144f071) `2026-12-21`
+- [这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081869&amp;idx=1&amp;sn=7375ef32a47228f62de4af469091b323) `2026-12-21`
+- [31万总奖金！新增 FDE 企业揭榜赛方向！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731898&amp;idx=1&amp;sn=0cf8fef1a38752c83427f07afb3ec4fb) `2026-12-21`
