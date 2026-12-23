@@ -2413,3 +2413,21 @@
 - [平均年龄25岁，见证华人AI青年创新力量｜2026云程奖颁奖典礼暨云程After Party](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081869&amp;idx=2&amp;sn=63e983cb87c51447a5ee4aa67144f071) `2026-12-21`
 - [这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081869&amp;idx=1&amp;sn=7375ef32a47228f62de4af469091b323) `2026-12-21`
 - [31万总奖金！新增 FDE 企业揭榜赛方向！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731898&amp;idx=1&amp;sn=0cf8fef1a38752c83427f07afb3ec4fb) `2026-12-21`
+
+## 2026-12-23 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 9 篇
+- **Feed 总量**: 32 篇
+- **累计已抓**: 1086 篇
+
+**本次新增：**
+- [从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812289&amp;idx=1&amp;sn=b452590bfc0dc45dcd47720af5193cb9) `2026-12-22`
+- [基于 OpenViking 搭建的 AI 同事都可以做什么？](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525864&amp;idx=2&amp;sn=6d4574eb49af997a5f8f1e8455def48d) `2026-12-22`
+- [ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525864&amp;idx=1&amp;sn=8aef15a7db53eac6a22715357d8ba32d) `2026-12-22`
+- [淘宝闪购语义平台·语义模型实践：语义层的骨架及AI取数的基石](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513155&amp;idx=1&amp;sn=b9a792b64a6be7b050ba9a27ddd2b518) `2026-12-22`
+- [公共 AI 能力走进研发场景：沉淀可复用的工程能力](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247521073&amp;idx=1&amp;sn=2488326a7941f5d1d0ddd3f4d0beb6d9) `2026-12-22`
+- [让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=3&amp;sn=a37c020b23069b97a9237a15ac8418b4) `2026-12-22`
+- [Claude Opus 5.6好不好用？它好像不太想让你用](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=2&amp;sn=9a53ea67d5187abbe8eded16fea043b7) `2026-12-22`
+- [GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=1&amp;sn=1c3bc57c41759bba34ce9d6de57ee12b) `2026-12-22`
+- [实时语音接入大模型：WebRTC 与 WebSocket 的弱网实测对比](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517857&amp;idx=1&amp;sn=910bf022ec4de913d787496837ee68ca) `2026-12-22`
