@@ -2431,3 +2431,21 @@
 - [Claude Opus 5.6好不好用？它好像不太想让你用](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=2&amp;sn=9a53ea67d5187abbe8eded16fea043b7) `2026-12-22`
 - [GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=1&amp;sn=1c3bc57c41759bba34ce9d6de57ee12b) `2026-12-22`
 - [实时语音接入大模型：WebRTC 与 WebSocket 的弱网实测对比](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517857&amp;idx=1&amp;sn=910bf022ec4de913d787496837ee68ca) `2026-12-22`
+
+## 2026-12-24 18:00:09 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 9 篇
+- **Feed 总量**: 33 篇
+- **累计已抓**: 1095 篇
+
+**本次新增：**
+- [一个真人 INTJ，开发了一个 Agent，叫做 openINTJ](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812346&amp;idx=1&amp;sn=f0bbb5ad5431a460bac5d2187f047846) `2026-12-23`
+- [《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进](https://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&amp;mid=2651783925&amp;idx=1&amp;sn=41607dad1256874654fd301859c78a88) `2026-12-24`
+- [从在线协作到离线训练：火山引擎 Agent 存储的六个应用场景](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525890&amp;idx=1&amp;sn=bffd4f4cb47aa2d7a9b2a34563e4a381) `2026-12-23`
+- [LOGOS v1.5：让科学语言与自然语言在同一基座中共存](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513174&amp;idx=1&amp;sn=fef9c00431e244f8e0f7f9930747f974) `2026-12-23`
+- [点击&amp;相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247548420&amp;idx=1&amp;sn=7e811e2ca8093c2e375075d6094fe00d) `2026-12-23`
+- [当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082444&amp;idx=2&amp;sn=b845f174f87a2758ccbe993fb1a682d2) `2026-12-23`
+- [超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082444&amp;idx=1&amp;sn=4be6e683a50e7ccef37051740c871d88) `2026-12-23`
+- [我把DeepSeek、Qwen、GLM编成了一支 AI 团队，小白教程来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731930&amp;idx=1&amp;sn=93acdcc8ff1ffd3b87e3ebbd7a071a4c) `2026-12-23`
+- [AgentCore Memory 记忆隔离：Agent 长期记忆的数据边界与跨会话复用](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517867&amp;idx=1&amp;sn=6a03a91c52283bd17904df9f214c8974) `2026-12-23`
