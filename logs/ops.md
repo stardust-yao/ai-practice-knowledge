@@ -2449,3 +2449,24 @@
 - [超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082444&amp;idx=1&amp;sn=4be6e683a50e7ccef37051740c871d88) `2026-12-23`
 - [我把DeepSeek、Qwen、GLM编成了一支 AI 团队，小白教程来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731930&amp;idx=1&amp;sn=93acdcc8ff1ffd3b87e3ebbd7a071a4c) `2026-12-23`
 - [AgentCore Memory 记忆隔离：Agent 长期记忆的数据边界与跨会话复用](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517867&amp;idx=1&amp;sn=6a03a91c52283bd17904df9f214c8974) `2026-12-23`
+
+## 2026-12-25 18:00:05 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 12 篇
+- **Feed 总量**: 36 篇
+- **累计已抓**: 1107 篇
+
+**本次新增：**
+- [从0到1手搓一个 Agent Harness](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812348&amp;idx=1&amp;sn=777283e18e45bce159d330ea0e69e891) `2026-12-24`
+- [模型之上：拆解视频 AI 落地的三重技术跃迁](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525889&amp;idx=1&amp;sn=33156dae47e295accd73fff65476c705) `2026-12-24`
+- [Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513184&amp;idx=1&amp;sn=b60ab270c71d7c1c612ed3c06f7bdf61) `2026-12-24`
+- [从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083111&amp;idx=3&amp;sn=fa9090d260c954563693543a4dc86a88) `2026-12-25`
+- [机器人如何跟上产线变化？走进三星RX Lab China](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083111&amp;idx=2&amp;sn=c08571b3da38acfb24ab523207070179) `2026-12-25`
+- [仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083111&amp;idx=1&amp;sn=9a4f99eed8d2ac62d4711199560d7d8b) `2026-12-25`
+- [让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082804&amp;idx=3&amp;sn=b514c8d251fa76c02a6065a60e4fc2e5) `2026-12-24`
+- [国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082804&amp;idx=2&amp;sn=0e5703fcfc652328e69b73d553f413a9) `2026-12-24`
+- [国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082804&amp;idx=1&amp;sn=1a11157eea28d30cf662b897c058899b) `2026-12-24`
+- [刚刚，腾讯开源Hy4.1 flash！更快更强](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082691&amp;idx=1&amp;sn=5178eef210e0402b3307c381f19b1483) `2026-12-24`
+- [我用 GPT-6.3 Astra 重现九百年前的《千里江山图》，完整提示词来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731981&amp;idx=1&amp;sn=f27db4be957d26e13e9adf4fda8e9ba2) `2026-12-24`
+- [阿里云 Agent Handbook 开源工程问题库，随查随调，持续更新](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517877&amp;idx=1&amp;sn=2e0471f96640267b467dcd6557ad139d) `2026-12-24`
