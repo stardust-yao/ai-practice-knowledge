@@ -2470,3 +2470,20 @@
 - [刚刚，腾讯开源Hy4.1 flash！更快更强](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082691&amp;idx=1&amp;sn=5178eef210e0402b3307c381f19b1483) `2026-12-24`
 - [我用 GPT-6.3 Astra 重现九百年前的《千里江山图》，完整提示词来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731981&amp;idx=1&amp;sn=f27db4be957d26e13e9adf4fda8e9ba2) `2026-12-24`
 - [阿里云 Agent Handbook 开源工程问题库，随查随调，持续更新](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517877&amp;idx=1&amp;sn=2e0471f96640267b467dcd6557ad139d) `2026-12-24`
+
+## 2026-12-26 18:00:15 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 8 篇
+- **Feed 总量**: 32 篇
+- **累计已抓**: 1115 篇
+
+**本次新增：**
+- [边界比能力更早决定 Agent 的成败](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812397&amp;idx=1&amp;sn=110f8dfea0ce19e6cd93f6e36315d688) `2026-12-25`
+- [开始许愿Wish Coding？     最近写代码，越来越像在“许愿”了。    需求丢给 Claude Code、Codex这类harness，代码很快生成，AI还会主动...](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247548457&amp;idx=1&amp;sn=026cda0dc8628aece4ceffeea7884d30) `2026-12-25`
+- [只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083275&amp;idx=3&amp;sn=bf06d80d3ec0b5dbb4dd6f37e858939f) `2026-12-26`
+- [AI Agent有自己的操作系统了，连屏幕都能按需生成](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083275&amp;idx=2&amp;sn=a1d0fb704b563858a13c05ad5c284fe1) `2026-12-26`
+- [冲进全球第一梯队的元宝搜索，到底有多能打？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083275&amp;idx=1&amp;sn=abc970f08b5d525d0cf927d16f13dc81) `2026-12-26`
+- [倒计时1天！2027 AI 进化峰会，明天现场见](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083169&amp;idx=1&amp;sn=3aff87f56815be41db79c1b1fa1fc567) `2026-12-25`
+- [AI 黑客 5 分钟就能拿到你的信息，但这一次，我们找到了它的破绽。](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731999&amp;idx=1&amp;sn=b1580e94d9afbc87b92067f3dbf7e198) `2026-12-25`
+- [从50道真实的问题，看 Agent 工程难点分布](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517884&amp;idx=1&amp;sn=327441787ce39bcd46e4a701ef36d102) `2026-12-25`
