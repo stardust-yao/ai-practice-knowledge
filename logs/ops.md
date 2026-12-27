@@ -2487,3 +2487,14 @@
 - [倒计时1天！2027 AI 进化峰会，明天现场见](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083169&amp;idx=1&amp;sn=3aff87f56815be41db79c1b1fa1fc567) `2026-12-25`
 - [AI 黑客 5 分钟就能拿到你的信息，但这一次，我们找到了它的破绽。](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247731999&amp;idx=1&amp;sn=b1580e94d9afbc87b92067f3dbf7e198) `2026-12-25`
 - [从50道真实的问题，看 Agent 工程难点分布](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&amp;mid=2247517884&amp;idx=1&amp;sn=327441787ce39bcd46e4a701ef36d102) `2026-12-25`
+
+## 2026-12-27 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 2 篇
+- **Feed 总量**: 25 篇
+- **累计已抓**: 1117 篇
+
+**本次新增：**
+- [刚刚，蚂蚁百灵开源新一代Flash模型！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083307&amp;idx=1&amp;sn=58efcf89e78d914fbd00e7e7a9b6427c) `2026-12-26`
+- [GitHub狂揽3.4万星！硅谷顶级 AI 知识库方案升级了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732008&amp;idx=1&amp;sn=ffc4871f4c25309d678751ab97326cd5) `2026-12-26`
