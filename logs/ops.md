@@ -2498,3 +2498,19 @@
 **本次新增：**
 - [刚刚，蚂蚁百灵开源新一代Flash模型！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083307&amp;idx=1&amp;sn=58efcf89e78d914fbd00e7e7a9b6427c) `2026-12-26`
 - [GitHub狂揽3.4万星！硅谷顶级 AI 知识库方案升级了](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732008&amp;idx=1&amp;sn=ffc4871f4c25309d678751ab97326cd5) `2026-12-26`
+
+## 2026-12-28 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 7 篇
+- **Feed 总量**: 29 篇
+- **累计已抓**: 1124 篇
+
+**本次新增：**
+- [Agent越多，写代码反而越差？CoCoder找到更优分工方式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083571&amp;idx=3&amp;sn=70ac0fb9ab7fc9fdf0835663a8796053) `2026-12-28`
+- [154字节就能做一个AI模型？仅三行代码，准确率高达95%](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083571&amp;idx=2&amp;sn=0212da10d05c090cd16471df3fc5cebf) `2026-12-28`
+- [物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083571&amp;idx=1&amp;sn=1394f152ea9e58c58045111ed8c216d8) `2026-12-28`
+- [一条Rollout就够了，多模态OPD提速11.5倍，性能反超在线蒸馏](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083424&amp;idx=3&amp;sn=78741c8e9f0a21790eb02b57231c6d6d) `2026-12-27`
+- [通用杀死具身？看看Pi创始人怎么说](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083424&amp;idx=2&amp;sn=4f55ea636a9994efac988852f0497633) `2026-12-27`
+- [十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083424&amp;idx=1&amp;sn=52a3c49a9b4327d5cf62bac3b204c822) `2026-12-27`
+- [推荐 6 个免费skill，让 AI 做的网页不再千篇一律！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732038&amp;idx=1&amp;sn=25325af1413b80e33101426031639a83) `2026-12-27`
