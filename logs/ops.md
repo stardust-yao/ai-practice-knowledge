@@ -2514,3 +2514,20 @@
 - [通用杀死具身？看看Pi创始人怎么说](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083424&amp;idx=2&amp;sn=4f55ea636a9994efac988852f0497633) `2026-12-27`
 - [十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083424&amp;idx=1&amp;sn=52a3c49a9b4327d5cf62bac3b204c822) `2026-12-27`
 - [推荐 6 个免费skill，让 AI 做的网页不再千篇一律！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732038&amp;idx=1&amp;sn=25325af1413b80e33101426031639a83) `2026-12-27`
+
+## 2026-12-29 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 8 篇
+- **Feed 总量**: 29 篇
+- **累计已抓**: 1132 篇
+
+**本次新增：**
+- [元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812419&amp;idx=2&amp;sn=2c9a1781fb12b067dc0e7c88f7182c5b) `2026-12-28`
+- [AI 编程时代的降熵方法与工程实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812419&amp;idx=1&amp;sn=98c5e4ca3748fac76b2bad74f06afc11) `2026-12-28`
+- [TSGR 淘宝主搜 ITEM&amp;SKU 混合粒度生成式检索：不只生成，更要价值选优](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513195&amp;idx=1&amp;sn=7f9722418d9337f9cd02325f9b6e0c27) `2026-12-28`
+- [开源社区下载量超 1800 万，OmniVoice 是什么？](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&amp;mid=2247521094&amp;idx=1&amp;sn=55d6a1f2adc800423d678662939b77ea) `2026-12-28`
+- [机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083806&amp;idx=3&amp;sn=04be08062e6706ad0b8cb8d6b3e60942) `2026-12-29`
+- [告别Xcode？OpenAI在iPhone上接管你的App开发！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083806&amp;idx=2&amp;sn=be6bfae148469abcfbe0281297f2284f) `2026-12-29`
+- [600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083806&amp;idx=1&amp;sn=47e4c3fd284214543e7122708906817c) `2026-12-29`
+- [从面壁智能的三代模型，看懂 Skydive 背后的技术演进！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732077&amp;idx=1&amp;sn=a344eef18e28b7db26b82b1a8c767e3d) `2026-12-28`
