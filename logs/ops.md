@@ -2531,3 +2531,16 @@
 - [告别Xcode？OpenAI在iPhone上接管你的App开发！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083806&amp;idx=2&amp;sn=be6bfae148469abcfbe0281297f2284f) `2026-12-29`
 - [600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651083806&amp;idx=1&amp;sn=47e4c3fd284214543e7122708906817c) `2026-12-29`
 - [从面壁智能的三代模型，看懂 Skydive 背后的技术演进！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732077&amp;idx=1&amp;sn=a344eef18e28b7db26b82b1a8c767e3d) `2026-12-28`
+
+## 2026-12-30 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 4 篇
+- **Feed 总量**: 26 篇
+- **累计已抓**: 1136 篇
+
+**本次新增：**
+- [UltraCache：高性能 KV Cache 架构实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812481&amp;idx=1&amp;sn=35a790428648a30ce26a1753589f6406) `2026-12-29`
+- [ArkCLI 一站式 GenMedia：“把梦开出去”](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525950&amp;idx=2&amp;sn=2925f40f267faa16e9946a206b96452e) `2026-12-29`
+- [从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525950&amp;idx=1&amp;sn=05b1501fd568da0c7e8f0dfa20e8fd05) `2026-12-29`
+- [企业落地 AI 绕不开的模型后训练，保姆教程来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732095&amp;idx=1&amp;sn=095b0107be28da599c1c99453e612929) `2026-12-29`
