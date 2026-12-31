@@ -2544,3 +2544,24 @@
 - [ArkCLI 一站式 GenMedia：“把梦开出去”](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525950&amp;idx=2&amp;sn=2925f40f267faa16e9946a206b96452e) `2026-12-29`
 - [从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525950&amp;idx=1&amp;sn=05b1501fd568da0c7e8f0dfa20e8fd05) `2026-12-29`
 - [企业落地 AI 绕不开的模型后训练，保姆教程来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732095&amp;idx=1&amp;sn=095b0107be28da599c1c99453e612929) `2026-12-29`
+
+## 2026-12-31 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 12 篇
+- **Feed 总量**: 34 篇
+- **累计已抓**: 1148 篇
+
+**本次新增：**
+- [万字长文：AI Infra 与内存墙——从 HBM 瓶颈到注意力架构演进](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&amp;mid=2649812523&amp;idx=1&amp;sn=d9db8438223892f1f239ae94d2c8f50e) `2026-12-30`
+- [一个人能用AI做出产品，谁会为它买单？｜2026 JueJinXLab 年度大会观察](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525963&amp;idx=2&amp;sn=96993d115b9f6fe5e86464ea84137ce3) `2026-12-30`
+- [要不，这次用AI把它做出来？](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&amp;mid=2247525963&amp;idx=1&amp;sn=b2584108ed3872018868fb5321201ee3) `2026-12-30`
+- [从黑盒到可观测：DataWorks DataAgent 的可观测能力建设](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&amp;mid=2247513216&amp;idx=1&amp;sn=fdf8557fe04699ff0488559c836c2c0a) `2026-12-30`
+- [Qwen-Audio-4上线千问AI平台，三款语音模型API同步开放](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247563080&amp;idx=1&amp;sn=8d49b5de654405f15547e704abf55a82) `2026-12-31`
+- [单图编辑国模第一！Qwen-Image-3.5来了](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&amp;mid=2247563075&amp;idx=1&amp;sn=03e55829b747b8a360a78b99ff8b2043) `2026-12-30`
+- [交易 Multi-Agent：从“会回答”到“会分工、会规划、会进化”｜得物技术](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&amp;mid=2247548483&amp;idx=1&amp;sn=a8d2077f1cbdccb93f5e1a471fe9c12e) `2026-12-30`
+- [3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084024&amp;idx=3&amp;sn=28dc6df2bd85c1d2b63bd7b7e3a1c50b) `2026-12-30`
+- [「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084024&amp;idx=2&amp;sn=0652620d8f201480522cc2fe2884a466) `2026-12-30`
+- [MAGI-2正式开源，全球开发者有了新的前沿视频模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084024&amp;idx=1&amp;sn=5ad4d020dd93269779be1b3c017ad01c) `2026-12-30`
+- [日榜第一，北大重磅综述：万物皆可 Coding！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732115&amp;idx=1&amp;sn=fc470439d1f92f47a9dfc00b0c77eac5) `2026-12-30`
+- [Datawhale 邀你晒出年度 AI 成果！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732104&amp;idx=1&amp;sn=b9a2565fa84119d1065f0a11d45c9bc8) `2026-12-30`
