@@ -2565,3 +2565,17 @@
 - [MAGI-2正式开源，全球开发者有了新的前沿视频模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084024&amp;idx=1&amp;sn=5ad4d020dd93269779be1b3c017ad01c) `2026-12-30`
 - [日榜第一，北大重磅综述：万物皆可 Coding！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732115&amp;idx=1&amp;sn=fc470439d1f92f47a9dfc00b0c77eac5) `2026-12-30`
 - [Datawhale 邀你晒出年度 AI 成果！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732104&amp;idx=1&amp;sn=b9a2565fa84119d1065f0a11d45c9bc8) `2026-12-30`
+
+## 2027-01-01 18:00:04 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 5 篇
+- **Feed 总量**: 30 篇
+- **累计已抓**: 1153 篇
+
+**本次新增：**
+- [OpenAI连发55篇论文，神秘AI挑战霍金赌局](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084494&amp;idx=1&amp;sn=dfec2d4d5729363da11b5b1d6f98092a) `2027-01-01`
+- [Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084414&amp;idx=3&amp;sn=c3379fb26a0dac258576adfc2a2a6291) `2026-12-31`
+- [Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084414&amp;idx=2&amp;sn=bff668d684e2e2996be64b7468f22c3e) `2026-12-31`
+- [灵巧手真进厂造自己了！我们去车间看了看](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084414&amp;idx=1&amp;sn=daa1888edb16602864d6859d6e77d5d3) `2026-12-31`
+- [跨年必读！马斯克、李飞飞转发的硅谷爆文！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732132&amp;idx=1&amp;sn=a9ddb4ca74142264fa1c0c27afc30825) `2026-12-31`
