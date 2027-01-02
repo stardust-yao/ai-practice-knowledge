@@ -2579,3 +2579,15 @@
 - [Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084414&amp;idx=2&amp;sn=bff668d684e2e2996be64b7468f22c3e) `2026-12-31`
 - [灵巧手真进厂造自己了！我们去车间看了看](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084414&amp;idx=1&amp;sn=daa1888edb16602864d6859d6e77d5d3) `2026-12-31`
 - [跨年必读！马斯克、李飞飞转发的硅谷爆文！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&amp;mid=2247732132&amp;idx=1&amp;sn=a9ddb4ca74142264fa1c0c27afc30825) `2026-12-31`
+
+## 2027-01-02 18:00:03 CST — 抓取运行
+
+- **状态**: success
+- **新文章**: 3 篇
+- **Feed 总量**: 28 篇
+- **累计已抓**: 1156 篇
+
+**本次新增：**
+- [AAAI 2027 Oral｜拒绝闭眼推理！Attention Harness用「视觉仪表盘」盯住视觉证据](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084541&amp;idx=3&amp;sn=f8190917be2966df653c4440eaa75b94) `2027-01-02`
+- [B300的FP64加速83倍！英伟达高精度计算有救了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084541&amp;idx=2&amp;sn=dd375631820e98875e34cca7109ea4dc) `2027-01-02`
+- [8年心血险被AI截胡！韦神提前交卷422页论文](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651084541&amp;idx=1&amp;sn=79967b606f34b28fd99b588532420fdf) `2027-01-02`
